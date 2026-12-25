@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F1F6FC"/>
+      <stop offset="100%" stop-color="#E2ECF9"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" rx="16" fill="url(#bg)"/>
+  
+        <path d="M115 240 C115 130 285 130 285 240 Z" fill="#0057B8" stroke="#0A192F" stroke-width="4"/>
+        <rect x="105" y="232" width="190" height="46" rx="14" fill="#FFFFFF" stroke="#0A192F" stroke-width="4"/>
+        <circle cx="200" cy="115" r="24" fill="#0A192F" stroke="#0A192F" stroke-width="3"/>
+        <rect x="172" y="242" width="56" height="26" rx="6" fill="#0A192F"/>
+        <text x="200" y="260" text-anchor="middle" fill="#FFFFFF" font-family="Arial,sans-serif" font-weight="800" font-size="12">ERZ 25</text>
+        
+  <text x="200" y="374" text-anchor="middle" fill="#334155" font-family="Arial,sans-serif" font-weight="700" font-size="13">KIŞLIK BERE & ATKI</text>
+</svg>
