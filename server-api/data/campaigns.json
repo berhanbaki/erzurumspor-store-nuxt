@@ -1,0 +1,74 @@
+[
+  {
+    "id": "cmp-1",
+    "slug": "yeni-sezon-forma-firsati",
+    "title": "Yeni Sezon Maç Formalarında Özel Fiyat",
+    "description": "2026-2027 sezonu tüm maç formalarında 1.500 TL üzeri siparişlerde ücretsiz kargo ve DADAS10 kuponuyla ekstra %10 indirim.",
+    "discountRate": 10,
+    "couponCode": "DADAS10",
+    "validUntil": "2027-05-31",
+    "categorySlug": "mac-formalari",
+    "bannerImage": "/images/banners/hero-sezon.svg",
+    "active": true
+  },
+  {
+    "id": "cmp-2",
+    "slug": "kislik-koleksiyon-indirimi",
+    "title": "Kışlık Mont, Kaban ve Berelerde %25 İndirim",
+    "description": "Erzurum soğuğuna dayanıklı termal kaban, mont, atkı ve bere setlerinde sezon fırsatı.",
+    "discountRate": 25,
+    "couponCode": "KIS25",
+    "validUntil": "2027-03-31",
+    "categorySlug": "kislik-urunler",
+    "bannerImage": "/images/banners/hero-kislik.svg",
+    "active": true
+  },
+  {
+    "id": "cmp-3",
+    "slug": "cocuk-taraftar-paketi",
+    "title": "Geleceğin Dadaşlarına Çocuk Forma Kampanyası",
+    "description": "Çocuk ve genç formalarında seçili modellerde %20'ye varan indirimler.",
+    "discountRate": 20,
+    "couponCode": "COCUK20",
+    "validUntil": "2027-06-30",
+    "categorySlug": "cocuk",
+    "bannerImage": "/images/banners/hero-sezon.svg",
+    "active": true
+  },
+  {
+    "id": "cmp-4",
+    "slug": "tribun-aksesuar-senligi",
+    "title": "Tribün Bayrak & Aksesuar Şenliği",
+    "description": "Bayrak, anahtarlık ve oto kokusu ürünlerinde avantajlı paket fiyatları.",
+    "discountRate": 15,
+    "couponCode": "TRIBUN15",
+    "validUntil": "2027-08-31",
+    "categorySlug": "aksesuar",
+    "bannerImage": "/images/banners/hero-aksesuar.svg",
+    "active": true
+  },
+  {
+    "id": "cmp-5",
+    "slug": "sweatshirt-sezon-firsati",
+    "title": "Sweatshirt & Eşofmanlarda Sepette İndirim",
+    "description": "Palandöken kapüşonlu ve antrenman üstlerinde avantajlı fiyatlar.",
+    "discountRate": 15,
+    "couponCode": "SWEAT15",
+    "validUntil": "2027-04-30",
+    "categorySlug": "sweatshirt",
+    "bannerImage": "/images/banners/hero-kislik.svg",
+    "active": true
+  },
+  {
+    "id": "cmp-6",
+    "slug": "tshirt-yaz-hazirligi",
+    "title": "Özel Seri Oversize T-Shirt Koleksiyonu",
+    "description": "'Bir Dadaş Gibi' ve '25 Özel Seri' tişörtlerde stoklarla sınırlı lansman fiyatları.",
+    "discountRate": 12,
+    "couponCode": "ERZ25",
+    "validUntil": "2027-09-30",
+    "categorySlug": "t-shirt",
+    "bannerImage": "/images/banners/hero-aksesuar.svg",
+    "active": true
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "bn-1",
+    "title": "2026-2027 Yeni Sezon Maç Formaları",
+    "subtitle": "Efsane Çubuklu, Palandöken Beyaz ve Gökbörü Koyu serileri şimdi satışta.",
+    "ctaText": "Formaları İncele",
+    "ctaLink": "/kategori/mac-formalari",
+    "image": "/images/banners/hero-sezon.svg",
+    "badge": "YENİ SEZON"
+  },
+  {
+    "id": "bn-2",
+    "title": "Palandöken Kış Koleksiyonu",
+    "subtitle": "Kaban, mont, bere ve atkılarda seçili ürünlerde %25'e varan indirim fırsatı.",
+    "ctaText": "Kışlık Ürünlere Git",
+    "ctaLink": "/kategori/kislik-urunler",
+    "image": "/images/banners/hero-kislik.svg",
+    "badge": "%25 İNDİRİM"
+  },
+  {
+    "id": "bn-3",
+    "title": "Tribün Ruhu Her Yerde",
+    "subtitle": "Bayraklar, özel seri anahtarlıklar, oto kokuları ve hediyelikler.",
+    "ctaText": "Aksesuarları Keşfet",
+    "ctaLink": "/kategori/aksesuar",
+    "image": "/images/banners/hero-aksesuar.svg",
+    "badge": "TRİBÜN ÖZEL"
+  },
+  {
+    "id": "bn-4",
+    "title": "1.500 TL Üzeri Ücretsiz Kargo",
+    "subtitle": "Tüm Türkiye'ye 1-3 iş günü içerisinde güvenli ve hızlı teslimat.",
+    "ctaText": "Kampanyaları Gör",
+    "ctaLink": "/kampanyalar",
+    "image": "/images/banners/hero-sezon.svg",
+    "badge": "ÜCRETSİZ KARGO"
+  }
+]
