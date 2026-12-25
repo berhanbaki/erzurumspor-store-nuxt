@@ -1,0 +1,98 @@
+[
+  {
+    "id": "cat-1",
+    "slug": "mac-formalari",
+    "name": "Maç Formaları",
+    "description": "2026-2027 sezonu profesyonel maç formaları",
+    "image": "/images/products/forma-cubuklu.svg",
+    "featured": true
+  },
+  {
+    "id": "cat-2",
+    "slug": "taraftar-formalari",
+    "name": "Taraftar Formaları",
+    "description": "Tribün ruhunu yansıtan günlük taraftar formaları",
+    "image": "/images/products/forma-taraftar.svg",
+    "featured": true
+  },
+  {
+    "id": "cat-3",
+    "slug": "erkek",
+    "name": "Erkek Giyim",
+    "description": "Erkek günlük ve antrenman koleksiyonu",
+    "image": "/images/products/tshirt-mavi.svg",
+    "featured": true
+  },
+  {
+    "id": "cat-4",
+    "slug": "kadin",
+    "name": "Kadın Giyim",
+    "description": "Kadın taraftar ve spor giyim serisi",
+    "image": "/images/products/tshirt-beyaz.svg",
+    "featured": true
+  },
+  {
+    "id": "cat-5",
+    "slug": "cocuk",
+    "name": "Çocuk & Genç",
+    "description": "Geleceğin Dadaşları için çocuk formaları ve takımları",
+    "image": "/images/products/forma-cubuklu.svg",
+    "featured": true
+  },
+  {
+    "id": "cat-6",
+    "slug": "t-shirt",
+    "name": "T-Shirt & Polo",
+    "description": "Özel baskılı oversize ve polo yaka tişörtler",
+    "image": "/images/products/tshirt-beyaz.svg",
+    "featured": true
+  },
+  {
+    "id": "cat-7",
+    "slug": "sweatshirt",
+    "name": "Sweatshirt & Eşofman",
+    "description": "Kapüşonlu sweatshirt ve kamp eşofman üstleri",
+    "image": "/images/products/sweat-mavi.svg",
+    "featured": true
+  },
+  {
+    "id": "cat-8",
+    "slug": "mont-yelek",
+    "name": "Mont, Kaban & Yelek",
+    "description": "Soğuk havalara dayanıklı teknik kaban ve montlar",
+    "image": "/images/products/mont-siyah.svg",
+    "featured": true
+  },
+  {
+    "id": "cat-9",
+    "slug": "sort",
+    "name": "Şort & Alt Giyim",
+    "description": "Antrenman ve maç şortları",
+    "image": "/images/products/sort-lacivert.svg",
+    "featured": false
+  },
+  {
+    "id": "cat-10",
+    "slug": "kislik-urunler",
+    "name": "Kışlık Ürünler",
+    "description": "Bere, atkı, eldiven ve polar serisi",
+    "image": "/images/products/bere-atki.svg",
+    "featured": true
+  },
+  {
+    "id": "cat-11",
+    "slug": "aksesuar",
+    "name": "Aksesuar & Hediyelik",
+    "description": "Anahtarlık, oto kokusu, kalem, kupa ve rozetler",
+    "image": "/images/products/aksesuar.svg",
+    "featured": true
+  },
+  {
+    "id": "cat-12",
+    "slug": "bayrak",
+    "name": "Bayrak & Tribün",
+    "description": "Farklı boyutlarda mavi-beyaz tribün bayrakları",
+    "image": "/images/products/bayrak.svg",
+    "featured": false
+  }
+]

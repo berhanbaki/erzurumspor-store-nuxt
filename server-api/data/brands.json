@@ -1,0 +1,66 @@
+[
+  {
+    "id": "br-1",
+    "slug": "dadas-store-koleksiyon",
+    "name": "Dadaş Store Koleksiyon",
+    "description": "Mağazaya özel tasarlanan özgün taraftar tekstil ve aksesuar koleksiyonu.",
+    "country": "Türkiye",
+    "logo": "/images/logo-emblem.svg"
+  },
+  {
+    "id": "br-2",
+    "slug": "palandoken-pro",
+    "name": "Palandöken Pro Sport",
+    "description": "Yüksek performanslı maç ve antrenman ekipmanları serisi.",
+    "country": "Türkiye",
+    "logo": "/images/logo-emblem.svg"
+  },
+  {
+    "id": "br-3",
+    "slug": "kartal-athletics",
+    "name": "Kartal Athletics",
+    "description": "Hafif ve nefes alan kumaş teknolojili spor giyim markası.",
+    "country": "Türkiye",
+    "logo": "/images/logo-emblem.svg"
+  },
+  {
+    "id": "br-4",
+    "slug": "mavi-beyaz-basics",
+    "name": "Mavi Beyaz Basics",
+    "description": "Günlük kullanıma uygun pamuklu tişört ve sweatshirt serisi.",
+    "country": "Türkiye",
+    "logo": "/images/logo-emblem.svg"
+  },
+  {
+    "id": "br-5",
+    "slug": "kuzey-yildizi",
+    "name": "Kuzey Yıldızı Outdoor",
+    "description": "Zorlu kış koşulları için termal mont, kaban ve yağmurluk üreticisi.",
+    "country": "Türkiye",
+    "logo": "/images/logo-emblem.svg"
+  },
+  {
+    "id": "br-6",
+    "slug": "tribun-line",
+    "name": "Tribün Line",
+    "description": "Bayrak, atkı, bere ve maç günü taraftar aksesuarları.",
+    "country": "Türkiye",
+    "logo": "/images/logo-emblem.svg"
+  },
+  {
+    "id": "br-7",
+    "slug": "anadolu-tekstil",
+    "name": "Anadolu Spor Tekstil",
+    "description": "Çocuk ve genç kategorisinde konforlu pamuklu spor ürünleri.",
+    "country": "Türkiye",
+    "logo": "/images/logo-emblem.svg"
+  },
+  {
+    "id": "br-8",
+    "slug": "buzul-gear",
+    "name": "Buzul Kışlık Ekipman",
+    "description": "Polar, termal içlik ve kışlık bere-eldiven koleksiyonları.",
+    "country": "Türkiye",
+    "logo": "/images/logo-emblem.svg"
+  }
+]
