@@ -1,0 +1,46 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isSignedIn() {
+      return request.auth != null;
+    }
+    function isOwner(uid) {
+      return isSignedIn() && request.auth.uid == uid;
+    }
+
+    // Kullanıcı profili: yalnızca kendi belgesini okuyabilir/yazabilir
+    match /users/{userId} {
+      allow read, write: if isOwner(userId);
+    }
+
+    // Sepet: kullanıcı yalnızca kendi sepetini yönetir
+    match /carts/{userId} {
+      allow read, write: if isOwner(userId);
+    }
+
+    // Favoriler: kullanıcı yalnızca kendi favorilerini yönetir
+    match /favorites/{userId} {
+      allow read, write: if isOwner(userId);
+    }
+
+    // Adresler: kullanıcı yalnızca kendi adreslerini okuyabilir/yazabilir
+    match /addresses/{addressId} {
+      allow read, update, delete: if isSignedIn() && resource.data.userId == request.auth.uid;
+      allow create: if isSignedIn() && request.resource.data.userId == request.auth.uid;
+    }
+
+    // Siparişler: kullanıcı yalnızca kendi siparişlerini görebilir ve oluşturabilir
+    match /orders/{orderId} {
+      allow read: if isSignedIn() && resource.data.userId == request.auth.uid;
+      allow create: if isSignedIn() && request.resource.data.userId == request.auth.uid;
+      allow update, delete: if false;
+    }
+
+    // Ürün yorumları: herkes okuyabilir, girişli kullanıcı kendi yorumunu ekleyip silebilir
+    match /reviews/{reviewId} {
+      allow read: if true;
+      allow create: if isSignedIn() && request.resource.data.userId == request.auth.uid;
+      allow update, delete: if isSignedIn() && resource.data.userId == request.auth.uid;
+    }
+  }
+}
